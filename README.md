@@ -1,24 +1,19 @@
-# PicoWireless.net Keyboard
+# MakerLab / PicoWireless.net Keyboard
 
-Keyboard with 106 keys v1.2
+Keyboard with 105 keys v1.2
 
 Size: 100%
 
 Controller: AT90USB1286
 
-Last Update: 2022/11
+Last Update: 2026/12
 
 
-PicoWireless.net (c) 2022
+MakerLab / PicoWireless.net (c) 2019 - 2026
 
-website:
+website / store:
 
-http://www.picowireless.net
-
-store:
-
-http://store.picowireless.net
-
+http://makerlab.com.pt
 
 
 ## Development Team
@@ -26,7 +21,7 @@ http://store.picowireless.net
 
 Nuno Mendes aka nmm aka picowireless
 
-nuno.mendes@picowireless.net
+nuno.mendes@picowireless.net / geral@makerlab.com.pt
 
 
 ## URL's
@@ -136,9 +131,9 @@ WS2812 Strip	B5
 
 ## Components
 
-R1, R2, R3, R4, R5  -> 4x 	Resistência 100R 1/4w
+R1, R2, R3, R4, R5  -> 4x 	Resistor 100R 1/4w
 
-R6, ... R29			-> 23x 	Resistência 470R 1/4w
+R6, ... R29			-> 23x 	Resistor 470R 1/4w
 
 Led1, Led2, Led3 	-> 3x 	Led Amarelo 3mm
 
