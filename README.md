@@ -9,7 +9,7 @@ Controller: AT90USB1286
 Last Update: 2026/12
 
 
-MakerLab / PicoWireless.net (c) 2022
+MakerLab / PicoWireless.net (c) 2019 - 2026
 
 website / store:
 
